@@ -2,6 +2,8 @@
 
 Bem-vindo(a) ao meu portfólio de projetos e atividades desenvolvidas!
 
+🔗 **Acesse meu portfólio online:** https://llgimenez.github.io/portfolio/
+
 ## Projetos
 
 * [Mundo SENAI 2026](https://github.com/llgimenez/mundo-senai-2026) - Projeto desenvolvido para o Mundo SENAI 2026.
