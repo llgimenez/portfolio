@@ -127,6 +127,20 @@
     right: 18px;
   }
 }
+.sigla-topo {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 50;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+  text-decoration: none;
+}
 
 .polaroid-capa-direta {
   width: 190px;
@@ -763,6 +777,7 @@
 
 </head>
 <body>
+  <a href="#topo" class="sigla-topo" aria-label="Voltar ao início">LG</a>
 
   <!-- Botão de alternância entre tema claro e escuro -->
   <button id="theme-toggle" class="pill-btn theme-toggle">Modo escuro</button>
